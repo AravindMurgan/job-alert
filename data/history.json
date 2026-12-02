@@ -57993,5 +57993,40 @@
     "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26492",
     "location": "London, United Kingdom",
     "foundAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "company": "Multiverse",
+    "title": "Analytics Engineer",
+    "url": "https://jobs.ashbyhq.com/multiverse/16c2d2f9-9837-4a33-8a27-6a700b463b89",
+    "location": "London",
+    "foundAt": "2026-12-02T09:05:19.255+00:00"
+  },
+  {
+    "company": "monday.com",
+    "title": "Software Engineer, Client Foundations",
+    "url": "https://jobs.ashbyhq.com/monday.com/40f0682f-179d-48b3-85fd-d164783e60d6",
+    "location": "London",
+    "foundAt": "2026-12-02T15:07:07.269+00:00"
+  },
+  {
+    "company": "Universal Music Group",
+    "title": "Observability Engineer",
+    "url": "https://umusic.wd5.myworkdayjobs.com/UMGUK/job/Kings-Cross-London/Observability-Engineer_UMG-23741-1",
+    "location": "Kings Cross, London",
+    "foundAt": "2026-11-02T18:33:54.585Z"
+  },
+  {
+    "company": "Universal Music Group",
+    "title": "Sr. Observability Engineer",
+    "url": "https://umusic.wd5.myworkdayjobs.com/UMGUK/job/Kings-Cross-London/Sr-Observability-Engineer_UMG-23778-1",
+    "location": "Kings Cross, London",
+    "foundAt": "2026-11-02T18:33:54.612Z"
+  },
+  {
+    "company": "Goldman Sachs",
+    "title": "Engineering - Software Engineer - Vice President - London",
+    "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/179748",
+    "location": "London, Greater London, England, United Kingdom",
+    "foundAt": "2026-12-02T00:00:00.000Z"
   }
 ]
