@@ -1,82 +1,5 @@
 [
   {
-    "company": "Barclays",
-    "title": "Software Engineer",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/Software-Engineer_JR-0000119491-1",
-    "location": "Northampton, Barclays Campus, Pavilion Drive",
-    "foundAt": "2026-11-05T20:49:08.566Z"
-  },
-  {
-    "company": "Rolls-Royce",
-    "title": "Software Engineer-Advanced planning and scheduling",
-    "url": "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Derby/Software-Engineer-Advanced-planning-and-scheduling_JR6157983",
-    "location": "Derby",
-    "foundAt": "2026-11-05T20:49:57.537Z"
-  },
-  {
-    "company": "Grafana Labs",
-    "title": "Senior Full Stack Engineer | Database Observability, Grafana Cloud | UK | Remote",
-    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6250630004",
-    "location": "United Kingdom (Remote)",
-    "foundAt": "2026-11-06T09:15:44-05:00"
-  },
-  {
-    "company": "Fanatics Betting",
-    "title": "Senior Platform Engineer",
-    "url": "https://job-boards.greenhouse.io/fanaticsfbg/jobs/4483677009",
-    "location": "London, England, United Kingdom",
-    "foundAt": "2026-11-06T06:35:46-05:00"
-  },
-  {
-    "company": "Darktrace",
-    "title": "QA Engineer",
-    "url": "https://darktrace.wd3.myworkdayjobs.com/DarktaceExternal/job/Cambridge-Office-United-Kingdom/QA-Engineer_JR102347",
-    "location": "Cambridge Office, United Kingdom",
-    "foundAt": "2026-11-06T15:46:54.265Z"
-  },
-  {
-    "company": "Trimble",
-    "title": "Technical Estimation Software Trainer",
-    "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/UK---Leeds/Technical-Training-Specialist---Estimation_R57369-1",
-    "location": "UK - Leeds",
-    "foundAt": "2026-11-06T15:47:32.926Z"
-  },
-  {
-    "company": "AVEVA",
-    "title": "IDAM Engineer",
-    "url": "https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Cambridge-United-Kingdom/IDAM-Engineer_R015957",
-    "location": "2 Locations",
-    "foundAt": "2026-11-06T15:47:50.359Z"
-  },
-  {
-    "company": "Bank of New York Mellon",
-    "title": "Forward Deployed Engineer",
-    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/80889",
-    "location": "Manchester, Greater Manchester, United Kingdom",
-    "foundAt": "2026-11-06T00:00:00.000Z"
-  },
-  {
-    "company": "monday.com",
-    "title": "Software Engineer - Tech Lead - Enterprise",
-    "url": "https://jobs.ashbyhq.com/monday.com/035a07cb-8468-46dc-9942-0e7246903563",
-    "location": "London",
-    "foundAt": "2026-11-06T16:10:26.987+00:00"
-  },
-  {
-    "company": "Cohere",
-    "title": "Software Engineer, ML Ops",
-    "url": "https://jobs.ashbyhq.com/cohere/2a9a9b65-4f1b-4387-aa7f-d58c78e738c4",
-    "location": "London",
-    "foundAt": "2026-11-06T15:53:30.169+00:00"
-  },
-  {
-    "company": "Barclays",
-    "title": "Product Engineer - M365 Unified Collaboration & Gen AI",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/Product-Engineer---M365-Unified-Collaboration---Gen-AI_JR-0000093099-1",
-    "location": "Knutsford, Radbroke Hall",
-    "foundAt": "2026-11-06T01:19:43.320Z"
-  },
-  {
     "company": "Rolls-Royce",
     "title": "Repair Design Engineer",
     "url": "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Bristol/Repair-Design-Engineer_JR6149363",
@@ -952,48 +875,6 @@
     "foundAt": "2026-12-05T09:51:21.323Z"
   },
   {
-    "company": "Motorola Solutions",
-    "title": "Applications Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cambridge-UK-ZUK140/Applications-Software-Engineer_R69505",
-    "location": "Cambridge, UK (ZUK140)",
-    "foundAt": "2026-11-06T00:30:35.299Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T00:33:30.566Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T00:33:31.086Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Data",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Data-Engineering_R235650",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T00:33:42.045Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Shared Platforms",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Shared-Platforms_R237511-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T00:33:46.053Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Developer Experience",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Developer-Experience_R236905-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T00:34:33.515Z"
-  },
-  {
     "company": "Bank of New York Mellon",
     "title": "Senior Vice President, Full-Stack Engineer",
     "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83600",
@@ -1001,101 +882,10 @@
     "foundAt": "2026-12-03T00:00:00.000Z"
   },
   {
-    "company": "Motorola Solutions",
-    "title": "Applications Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cambridge-UK-ZUK140/Applications-Software-Engineer_R69505",
-    "location": "Cambridge, UK (ZUK140)",
-    "foundAt": "2026-11-06T08:03:46.979Z"
-  },
-  {
-    "company": "Universal Music Group",
-    "title": "Observability Engineer",
-    "url": "https://umusic.wd5.myworkdayjobs.com/UMGUK/job/Kings-Cross-London/Observability-Engineer_UMG-23741-1",
-    "location": "Kings Cross, London",
-    "foundAt": "2026-11-06T08:03:52.766Z"
-  },
-  {
-    "company": "Universal Music Group",
-    "title": "Sr. Observability Engineer",
-    "url": "https://umusic.wd5.myworkdayjobs.com/UMGUK/job/Kings-Cross-London/Sr-Observability-Engineer_UMG-23778-1",
-    "location": "Kings Cross, London",
-    "foundAt": "2026-11-06T08:03:52.787Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T08:06:40.504Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T08:06:41.149Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Data",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Data-Engineering_R235650",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T08:06:50.286Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Shared Platforms",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Shared-Platforms_R237511-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T08:06:51.888Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Developer Experience",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Developer-Experience_R236905-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T08:07:21.207Z"
-  },
-  {
     "company": "Barclays",
     "title": "AI Platform Engineer",
     "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/Senior-Software-Engineer_JR-0000082428",
     "location": "2 Locations",
     "foundAt": "2026-12-04T17:01:45.732Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T17:05:08.936Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T17:05:09.439Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Data",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Data-Engineering_R235650",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T17:05:18.656Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Shared Platforms",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Shared-Platforms_R237511-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T17:05:20.709Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Developer Experience",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Developer-Experience_R236905-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-06T17:06:14.691Z"
   }
 ]
