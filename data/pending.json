@@ -1,40 +1,5 @@
 [
   {
-    "company": "Rolls-Royce",
-    "title": "Repair Design Engineer",
-    "url": "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Bristol/Repair-Design-Engineer_JR6149363",
-    "location": "Bristol",
-    "foundAt": "2026-11-09T02:06:49.357Z"
-  },
-  {
-    "company": "Trimble",
-    "title": "Technical Construction Software Trainer",
-    "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/UK---Leeds/Technical-Training-Specialist---Electrical-Design-Software-_R57368",
-    "location": "UK - Leeds",
-    "foundAt": "2026-11-09T09:43:49.235Z"
-  },
-  {
-    "company": "Lendable",
-    "title": "Senior Product Engineer",
-    "url": "https://jobs.ashbyhq.com/lendable/e80a5e5b-922d-4ce7-9837-3acf0b5f33b1",
-    "location": "London",
-    "foundAt": "2026-11-09T13:29:54.938+00:00"
-  },
-  {
-    "company": "Barclays",
-    "title": "Lead Platform Engineer",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/Lead-Platform-Engineer_JR-0000138941",
-    "location": "Glasgow Campus",
-    "foundAt": "2026-11-09T20:10:50.674Z"
-  },
-  {
-    "company": "Barclays",
-    "title": "Engineering Lead",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/Engineering-Lead_JR-0000121019",
-    "location": "Glasgow Campus",
-    "foundAt": "2026-11-09T20:10:51.391Z"
-  },
-  {
     "company": "Motorola Solutions",
     "title": "Java Software Engineer",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/United-Kingdom-Offsite-ZUK99/Java-Software-Engineer_R70601",
@@ -47,13 +12,6 @@
     "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Amazon-Connect_R999172",
     "location": "Nottingham,  Eng",
     "foundAt": "2026-11-10T10:30:40.286Z"
-  },
-  {
-    "company": "Computershare",
-    "title": "Head of Platform and AI Engineering",
-    "url": "https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13420",
-    "location": "London, United Kingdom",
-    "foundAt": "2026-11-10T00:00:00.000Z"
   },
   {
     "company": "Lendable",
@@ -973,59 +931,10 @@
     "foundAt": "2026-12-09T01:47:08.924Z"
   },
   {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-09T01:49:45.151Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-09T01:49:45.458Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Applications Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cambridge-UK-ZUK140/Applications-Software-Engineer_R69505",
-    "location": "Cambridge, UK (ZUK140)",
-    "foundAt": "2026-11-09T13:44:58.489Z"
-  },
-  {
-    "company": "AVEVA",
-    "title": "Software Engineer, Core AI Services",
-    "url": "https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Engineer--Core-AI-Services_R015306-1",
-    "location": "Cambridge, United Kingdom",
-    "foundAt": "2026-11-09T13:45:11.989Z"
-  },
-  {
-    "company": "AVEVA",
-    "title": "Senior Software Engineer, Core AI Services",
-    "url": "https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Cambridge-United-Kingdom/Lead-AI-Engineer---Cloud---Platform-Services_R011753",
-    "location": "Cambridge, United Kingdom",
-    "foundAt": "2026-11-09T13:45:12.989Z"
-  },
-  {
     "company": "AVEVA",
     "title": "VP, Solutions Engineering",
     "url": "https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/London-Cannon-Street/VP--Solutions-Engineering_R016190-1",
     "location": "2 Locations",
     "foundAt": "2026-12-04T13:45:16.024Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-09T13:50:17.904Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-09T13:50:18.743Z"
   }
 ]
