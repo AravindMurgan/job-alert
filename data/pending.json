@@ -1,40 +1,5 @@
 [
   {
-    "company": "Motorway",
-    "title": "Lead Generative AI Engineer",
-    "url": "https://jobs.ashbyhq.com/motorway/0fb2dd40-1511-4050-a265-c0aaf18b876d",
-    "location": "London",
-    "foundAt": "2026-11-11T14:58:24.282+00:00"
-  },
-  {
-    "company": "Motorway",
-    "title": "Senior Generative AI Engineer",
-    "url": "https://jobs.ashbyhq.com/motorway/7f66032e-f7b7-4a8d-b56b-e5ea344b21f8",
-    "location": "London",
-    "foundAt": "2026-11-11T15:41:19.130+00:00"
-  },
-  {
-    "company": "Motorway",
-    "title": "Senior Platform Engineer - Developer Experience",
-    "url": "https://jobs.ashbyhq.com/motorway/e562688f-7c97-4c61-b097-e08b45fe4649",
-    "location": "London",
-    "foundAt": "2026-11-11T15:47:41.643+00:00"
-  },
-  {
-    "company": "Octopus Energy",
-    "title": "Heat Pump Engineer",
-    "url": "https://jobs.lever.co/octoenergy/735a2105-bd82-4be0-b110-837bb4fd16d0",
-    "location": "Slough (GB)",
-    "foundAt": "2026-11-11T15:15:21.836Z"
-  },
-  {
-    "company": "Octopus Energy",
-    "title": "Heat Pump Engineer - South West",
-    "url": "https://jobs.lever.co/octoenergy/6bf8e460-184f-4fbf-bb52-921d0315f23f",
-    "location": "Dorchester (GB)",
-    "foundAt": "2026-11-11T15:06:59.697Z"
-  },
-  {
     "company": "Grafana Labs",
     "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | UK | Remote",
     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256074004",
@@ -47,13 +12,6 @@
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Software-Engineer_R70224",
     "location": "Glasgow, UK (ZUK118)",
     "foundAt": "2026-11-12T16:06:49.230Z"
-  },
-  {
-    "company": "Bank of New York Mellon",
-    "title": "Senior Vice President, Full-Stack Engineer",
-    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/80916",
-    "location": "London, United Kingdom",
-    "foundAt": "2026-11-12T00:00:00.000Z"
   },
   {
     "company": "Kraken",
@@ -931,45 +889,10 @@
     "foundAt": "2026-12-10T00:00:00.000Z"
   },
   {
-    "company": "Motorola Solutions",
-    "title": "Applications Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cambridge-UK-ZUK140/Applications-Software-Engineer_R69505",
-    "location": "Cambridge, UK (ZUK140)",
-    "foundAt": "2026-11-11T10:24:40.938Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Java Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/United-Kingdom-Offsite-ZUK99/Java-Software-Engineer_R70601",
-    "location": "United Kingdom Offsite (ZUK99), More...",
-    "foundAt": "2026-11-11T10:24:40.959Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-11T10:28:38.508Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-11T10:28:38.814Z"
-  },
-  {
     "company": "Goldman Sachs",
     "title": "The Core Engineering - London - Associate - Software Engineering",
     "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/186816",
     "location": "London, Greater London, England, United Kingdom",
     "foundAt": "2026-11-23T00:00:00.000Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-12T03:39:20.052Z"
   }
 ]
