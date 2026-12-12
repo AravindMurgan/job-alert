@@ -894,5 +894,54 @@
     "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/186816",
     "location": "London, Greater London, England, United Kingdom",
     "foundAt": "2026-11-23T00:00:00.000Z"
+  },
+  {
+    "company": "Barclays",
+    "title": "Technical Engineering Lead",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/Tech-Delivery-Lead_JR-0000103091-1",
+    "location": "Northampton, Barclays Campus, Pavilion Drive",
+    "foundAt": "2026-12-12T18:55:02.392Z"
+  },
+  {
+    "company": "Barclays",
+    "title": "Senior Data Platform Engineer",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/Senior-Data-Platform-Engineer_JR-0000099664-1",
+    "location": "Glasgow Campus",
+    "foundAt": "2026-12-10T18:55:02.871Z"
+  },
+  {
+    "company": "Barclays",
+    "title": "Senior Java Developer",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/Lead-Java-Developer---Integration-Services_JR-0000121750-1",
+    "location": "Glasgow Campus",
+    "foundAt": "2026-12-08T18:55:04.374Z"
+  },
+  {
+    "company": "Barclays",
+    "title": "MI Engineering Lead",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/Engineering-Lead_JR-0000121019",
+    "location": "Glasgow Campus",
+    "foundAt": "2026-12-08T18:55:04.395Z"
+  },
+  {
+    "company": "Barclays",
+    "title": "Application Support - Service Engineer",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/Application-Support---Service-Engineer_JR-0000118756-1",
+    "location": "Knutsford, Radbroke Hall",
+    "foundAt": "2026-12-08T18:55:04.417Z"
+  },
+  {
+    "company": "Capital One",
+    "title": "Lead Software Development Engineer - Services",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
+    "location": "Nottingham,  Eng",
+    "foundAt": "2026-11-12T18:59:56.407Z"
+  },
+  {
+    "company": "Capital One",
+    "title": "Senior Software Development Engineer - Services",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
+    "location": "Nottingham,  Eng",
+    "foundAt": "2026-11-12T18:59:57.175Z"
   }
 ]
