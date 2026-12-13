@@ -1,33 +1,5 @@
 [
   {
-    "company": "Grafana Labs",
-    "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | UK | Remote",
-    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256074004",
-    "location": "United Kingdom (Remote)",
-    "foundAt": "2026-11-12T10:42:10-05:00"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Software-Engineer_R70224",
-    "location": "Glasgow, UK (ZUK118)",
-    "foundAt": "2026-11-12T16:06:49.230Z"
-  },
-  {
-    "company": "Kraken",
-    "title": "Software Engineer II - Frontend - Developer Platform ",
-    "url": "https://jobs.ashbyhq.com/kraken.com/932fa767-7a6d-45bb-807b-48f881b53aeb",
-    "location": "United Kingdom",
-    "foundAt": "2026-11-12T18:05:54.487+00:00"
-  },
-  {
-    "company": "Magentic",
-    "title": "AI Product Engineer",
-    "url": "https://jobs.ashbyhq.com/magentic/13f5cf7d-2da6-49d8-85a8-72f6b215b81c",
-    "location": "London",
-    "foundAt": "2026-11-12T16:34:22.195+00:00"
-  },
-  {
     "company": "Ruby Labs",
     "title": "AI Engineer",
     "url": "https://jobs.ashbyhq.com/ruby-labs/fbd0a088-0104-4802-a693-2690be572181",
@@ -68,13 +40,6 @@
     "url": "https://jobs.ashbyhq.com/lovable/85d689a5-3e1d-410e-8aaf-eb6480198a83",
     "location": "London",
     "foundAt": "2026-11-13T18:21:51.527+00:00"
-  },
-  {
-    "company": "Barclays",
-    "title": "Senior Software Engineer",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/Senior-Software-Engineer_JR-0000098811",
-    "location": "2 Locations",
-    "foundAt": "2026-11-12T14:35:36.047Z"
   },
   {
     "company": "Rightmove",
@@ -929,19 +894,5 @@
     "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/Application-Support---Service-Engineer_JR-0000118756-1",
     "location": "Knutsford, Radbroke Hall",
     "foundAt": "2026-12-08T18:55:04.417Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-12T18:59:56.407Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-12T18:59:57.175Z"
   }
 ]
