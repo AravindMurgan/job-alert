@@ -1,40 +1,5 @@
 [
   {
-    "company": "Rightmove",
-    "title": "Platform Engineer - Developer Experience",
-    "url": "https://job-boards.eu.greenhouse.io/rightmovecareers/jobs/5028585101",
-    "location": "London, UK",
-    "foundAt": "2026-11-16T05:55:08-05:00"
-  },
-  {
-    "company": "Rightmove",
-    "title": "Senior Platform Engineer - Cloud Foundations",
-    "url": "https://job-boards.eu.greenhouse.io/rightmovecareers/jobs/5028363101",
-    "location": "London, UK",
-    "foundAt": "2026-11-16T05:38:45-05:00"
-  },
-  {
-    "company": "Kraken",
-    "title": "Software Engineer II - React Native - Consumer Growth",
-    "url": "https://jobs.ashbyhq.com/kraken.com/d3549511-b90d-4a7c-9071-99220fd93897",
-    "location": "United Kingdom",
-    "foundAt": "2026-11-16T11:47:44.111+00:00"
-  },
-  {
-    "company": "Rolls-Royce",
-    "title": "Model-Based Software Engineer - Naval",
-    "url": "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Bristol/Model-Based-Software-Engineer---Naval_JR6163309",
-    "location": "Bristol",
-    "foundAt": "2026-11-16T12:38:40.297Z"
-  },
-  {
-    "company": "Trainline",
-    "title": "Engineer - .NET Backend (London)",
-    "url": "https://jobs.ashbyhq.com/trainline/8cd86ce9-f9d7-4247-947a-a7c42bcc9b8b",
-    "location": "London",
-    "foundAt": "2026-11-16T14:08:59.823+00:00"
-  },
-  {
     "company": "Barclays",
     "title": "Product Engineer - M365 Unified Collaboration & Gen AI",
     "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/Product-Engineer---M365-Unified-Collaboration---Gen-AI_JR-0000137652-1",
@@ -866,47 +831,5 @@
     "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/Python-Engineer_JR-0000080586-1",
     "location": "Northampton, Barclays Campus, Pavilion Drive",
     "foundAt": "2026-12-16T15:00:36.534Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Engineer C# (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
-    "location": "London",
-    "foundAt": "2026-11-16T15:00:38.980Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "End User Support Senior Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
-    "location": "Belfast",
-    "foundAt": "2026-11-16T15:00:39.006Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Senior Software Engineer (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Engineer--Full-Stack-_R5298-2",
-    "location": "Belfast",
-    "foundAt": "2026-11-16T15:00:39.041Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "QA Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
-    "location": "Belfast",
-    "foundAt": "2026-11-16T15:00:39.064Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-16T15:05:39.766Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-16T15:05:40.191Z"
   }
 ]
