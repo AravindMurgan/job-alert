@@ -1,45 +1,10 @@
 [
   {
-    "company": "Rolls-Royce",
-    "title": "System Safety Engineer",
-    "url": "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Bristol-Griffon-Hall/System-Safety-Engineer_JR6162420-1",
-    "location": "Bristol Griffon Hall",
-    "foundAt": "2026-11-17T22:02:17.506Z"
-  },
-  {
-    "company": "Algolia",
-    "title": "Senior Solutions Engineer",
-    "url": "https://job-boards.greenhouse.io/algolia/jobs/6177553004",
-    "location": "London, England",
-    "foundAt": "2026-11-18T10:11:50-05:00"
-  },
-  {
-    "company": "ClearBank",
-    "title": "VP of Engineering",
-    "url": "https://jobs.ashbyhq.com/clearbank/286059a4-70bc-4128-999a-3873abadde80",
-    "location": "London Office - Hybrid",
-    "foundAt": "2026-11-18T14:19:23.465+00:00"
-  },
-  {
-    "company": "Trainline",
-    "title": "Engineer - .NET Backend (London)",
-    "url": "https://jobs.ashbyhq.com/trainline/26bf3d2e-0ed4-4999-bdd1-555ead49f9f5",
-    "location": "London",
-    "foundAt": "2026-11-18T13:09:08.218+00:00"
-  },
-  {
     "company": "Causaly",
     "title": "Senior Agent Harness Engineer",
     "url": "https://jobs.ashbyhq.com/causaly/bde799b5-97ce-485c-a224-a535c7894f4b",
     "location": "London",
     "foundAt": "2026-11-18T16:42:02.586+00:00"
-  },
-  {
-    "company": "Octopus Energy",
-    "title": "Head of Software",
-    "url": "https://jobs.lever.co/octoenergy/b6ab2645-e504-4c81-ae18-6c0d40af59b7",
-    "location": "Sheffield (GB)",
-    "foundAt": "2026-11-18T12:40:52.970Z"
   },
   {
     "company": "Darktrace",
@@ -826,200 +791,11 @@
     "foundAt": "2026-12-17T19:10:51.238+00:00"
   },
   {
-    "company": "TP ICAP",
-    "title": "Engineer C# (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
-    "location": "London",
-    "foundAt": "2026-11-17T20:00:33.631Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "End User Support Senior Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
-    "location": "Belfast",
-    "foundAt": "2026-11-17T20:00:33.665Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Senior Software Engineer (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Engineer--Full-Stack-_R5298-2",
-    "location": "Belfast",
-    "foundAt": "2026-11-17T20:00:33.714Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "QA Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
-    "location": "Belfast",
-    "foundAt": "2026-11-17T20:00:33.784Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-17T20:05:34.212Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-17T20:05:34.649Z"
-  },
-  {
     "company": "Wayve",
     "title": "Senior Technical Program Manager - AV Engineering",
     "url": "https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f",
     "location": "London, United Kingdom",
     "foundAt": "2026-12-17T20:39:41.520+00:00"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Applications Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cambridge-UK-ZUK140/Applications-Software-Engineer_R69505",
-    "location": "Cambridge, UK (ZUK140)",
-    "foundAt": "2026-11-17T23:31:21.702Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Java Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/United-Kingdom-Offsite-ZUK99/Java-Software-Engineer_R70601",
-    "location": "United Kingdom Offsite (ZUK99), More...",
-    "foundAt": "2026-11-17T23:31:21.727Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Full Stack Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Edinburgh-UK-ZUK129/Full-Stack-Engineer_R65798",
-    "location": "Edinburgh, UK (ZUK129)",
-    "foundAt": "2026-11-17T23:31:22.383Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Engineer C# (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
-    "location": "London",
-    "foundAt": "2026-11-17T23:31:26.986Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "End User Support Senior Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
-    "location": "Belfast",
-    "foundAt": "2026-11-17T23:31:27.018Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Senior Software Engineer (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Engineer--Full-Stack-_R5298-2",
-    "location": "Belfast",
-    "foundAt": "2026-11-17T23:31:27.050Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "QA Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
-    "location": "Belfast",
-    "foundAt": "2026-11-17T23:31:27.076Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-17T23:37:27.157Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-17T23:37:27.544Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Engineer C# (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
-    "location": "London",
-    "foundAt": "2026-11-18T02:40:31.757Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "End User Support Senior Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
-    "location": "Belfast",
-    "foundAt": "2026-11-18T02:40:31.788Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Senior Software Engineer (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Engineer--Full-Stack-_R5298-2",
-    "location": "Belfast",
-    "foundAt": "2026-11-18T02:40:31.807Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "QA Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
-    "location": "Belfast",
-    "foundAt": "2026-11-18T02:40:31.825Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-18T02:44:57.512Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-18T02:44:57.865Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Engineer C# (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
-    "location": "London",
-    "foundAt": "2026-11-18T08:50:31.027Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "End User Support Senior Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
-    "location": "Belfast",
-    "foundAt": "2026-11-18T08:50:31.043Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Senior Software Engineer (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Engineer--Full-Stack-_R5298-2",
-    "location": "Belfast",
-    "foundAt": "2026-11-18T08:50:31.060Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "QA Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
-    "location": "Belfast",
-    "foundAt": "2026-11-18T08:50:31.078Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Lead Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer---Services_R235339-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-18T08:55:27.589Z"
-  },
-  {
-    "company": "Capital One",
-    "title": "Senior Software Development Engineer - Services",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
-    "location": "Nottingham,  Eng",
-    "foundAt": "2026-11-18T08:55:27.955Z"
   },
   {
     "company": "Barclays",
@@ -1034,34 +810,6 @@
     "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/Scrum-Master_JR-0000118934",
     "location": "Knutsford, Radbroke Hall",
     "foundAt": "2026-12-14T15:28:42.614Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Engineer C# (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
-    "location": "London",
-    "foundAt": "2026-11-18T15:28:46.477Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "End User Support Senior Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
-    "location": "Belfast",
-    "foundAt": "2026-11-18T15:28:46.499Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Senior Software Engineer (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Engineer--Full-Stack-_R5298-2",
-    "location": "Belfast",
-    "foundAt": "2026-11-18T15:28:46.518Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "QA Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
-    "location": "Belfast",
-    "foundAt": "2026-11-18T15:28:46.536Z"
   },
   {
     "company": "Capital One",
