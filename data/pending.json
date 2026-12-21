@@ -1,26 +1,5 @@
 [
   {
-    "company": "Barclays",
-    "title": "Java Engineer – Artifact & Container Platform",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/Software-Engineer_JR-0000126925",
-    "location": "Glasgow Campus",
-    "foundAt": "2026-11-20T17:15:02.979Z"
-  },
-  {
-    "company": "Barclays",
-    "title": "Container & Artifact Platform Engineer",
-    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/Platform-Engineer_JR-0000116479-1",
-    "location": "Glasgow Campus",
-    "foundAt": "2026-11-20T17:15:03.374Z"
-  },
-  {
-    "company": "Lendable",
-    "title": "Analytics Engineer",
-    "url": "https://jobs.ashbyhq.com/lendable/475dcdf5-e2b4-4281-87b3-815297417ceb",
-    "location": "London",
-    "foundAt": "2026-11-20T17:59:32.726+00:00"
-  },
-  {
     "company": "Kantar",
     "title": "Senior Software Engineer AI",
     "url": "https://kantar.wd3.myworkdayjobs.com/KANTAR/job/London-South-Bank-Central/Senior-Data-Scientist---Digital-Twins_R100334-2",
@@ -243,13 +222,6 @@
     "url": "https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Leeds/Project-Manager-II_R117090",
     "location": "Leeds",
     "foundAt": "2026-11-30T14:36:47.320Z"
-  },
-  {
-    "company": "Rolls-Royce",
-    "title": "Configuration Engineer",
-    "url": "https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Bristol/Configuration-Engineer_JR6159692-1",
-    "location": "Bristol",
-    "foundAt": "2026-11-21T05:03:19.062Z"
   },
   {
     "company": "Kraken",
@@ -756,27 +728,6 @@
     "foundAt": "2026-11-24T02:36:07.321Z"
   },
   {
-    "company": "Motorola Solutions",
-    "title": "Applications Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cambridge-UK-ZUK140/Applications-Software-Engineer_R69505",
-    "location": "Cambridge, UK (ZUK140)",
-    "foundAt": "2026-11-20T19:43:53.256Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Java Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/United-Kingdom-Offsite-ZUK99/Java-Software-Engineer_R70601",
-    "location": "United Kingdom Offsite (ZUK99), More...",
-    "foundAt": "2026-11-20T19:43:53.277Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Full Stack Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Edinburgh-UK-ZUK129/Full-Stack-Engineer_R65798",
-    "location": "Edinburgh, UK (ZUK129)",
-    "foundAt": "2026-11-20T19:43:53.790Z"
-  },
-  {
     "company": "RELX",
     "title": "Senior Fullstack Java Software Engineer",
     "url": "https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/London-Wall/Senior-Fullstack-Java-Software-Engineer_R121731",
@@ -785,205 +736,9 @@
   },
   {
     "company": "TP ICAP",
-    "title": "Engineer C# (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
-    "location": "London",
-    "foundAt": "2026-11-20T19:44:07.425Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "End User Support Senior Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
-    "location": "Belfast",
-    "foundAt": "2026-11-20T19:44:07.440Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "QA Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
-    "location": "Belfast",
-    "foundAt": "2026-11-20T19:44:07.457Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Applications Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cambridge-UK-ZUK140/Applications-Software-Engineer_R69505",
-    "location": "Cambridge, UK (ZUK140)",
-    "foundAt": "2026-11-20T22:53:29.819Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Java Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/United-Kingdom-Offsite-ZUK99/Java-Software-Engineer_R70601",
-    "location": "United Kingdom Offsite (ZUK99), More...",
-    "foundAt": "2026-11-20T22:53:29.847Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Full Stack Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Edinburgh-UK-ZUK129/Full-Stack-Engineer_R65798",
-    "location": "Edinburgh, UK (ZUK129)",
-    "foundAt": "2026-11-20T22:53:30.366Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Engineer C# (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
-    "location": "London",
-    "foundAt": "2026-11-20T22:53:39.962Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "End User Support Senior Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
-    "location": "Belfast",
-    "foundAt": "2026-11-20T22:53:39.997Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Senior Software Engineer (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Engineer--Full-Stack-_R5298-2",
-    "location": "Belfast",
-    "foundAt": "2026-11-20T22:53:40.033Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "QA Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
-    "location": "Belfast",
-    "foundAt": "2026-11-20T22:53:40.058Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Applications Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cambridge-UK-ZUK140/Applications-Software-Engineer_R69505",
-    "location": "Cambridge, UK (ZUK140)",
-    "foundAt": "2026-11-21T01:47:56.713Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Java Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/United-Kingdom-Offsite-ZUK99/Java-Software-Engineer_R70601",
-    "location": "United Kingdom Offsite (ZUK99), More...",
-    "foundAt": "2026-11-21T01:47:56.736Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Full Stack Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Edinburgh-UK-ZUK129/Full-Stack-Engineer_R65798",
-    "location": "Edinburgh, UK (ZUK129)",
-    "foundAt": "2026-11-21T01:47:57.235Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Engineer C# (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
-    "location": "London",
-    "foundAt": "2026-11-21T01:48:06.064Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "End User Support Senior Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
-    "location": "Belfast",
-    "foundAt": "2026-11-21T01:48:06.095Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Senior Software Engineer (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Engineer--Full-Stack-_R5298-2",
-    "location": "Belfast",
-    "foundAt": "2026-11-21T01:48:06.130Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "QA Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
-    "location": "Belfast",
-    "foundAt": "2026-11-21T01:48:06.155Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Applications Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cambridge-UK-ZUK140/Applications-Software-Engineer_R69505",
-    "location": "Cambridge, UK (ZUK140)",
-    "foundAt": "2026-11-21T07:57:49.689Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Java Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/United-Kingdom-Offsite-ZUK99/Java-Software-Engineer_R70601",
-    "location": "United Kingdom Offsite (ZUK99), More...",
-    "foundAt": "2026-11-21T07:57:49.720Z"
-  },
-  {
-    "company": "Motorola Solutions",
-    "title": "Full Stack Software Engineer",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Edinburgh-UK-ZUK129/Full-Stack-Engineer_R65798",
-    "location": "Edinburgh, UK (ZUK129)",
-    "foundAt": "2026-11-21T07:57:50.252Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Engineer C# (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
-    "location": "London",
-    "foundAt": "2026-11-21T07:57:57.065Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "End User Support Senior Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
-    "location": "Belfast",
-    "foundAt": "2026-11-21T07:57:57.095Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Senior Software Engineer (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Engineer--Full-Stack-_R5298-2",
-    "location": "Belfast",
-    "foundAt": "2026-11-21T07:57:57.122Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "QA Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
-    "location": "Belfast",
-    "foundAt": "2026-11-21T07:57:57.148Z"
-  },
-  {
-    "company": "TP ICAP",
     "title": "Senior Software Engineer (Python)",
     "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Software-Engineer--Python-_R6151",
     "location": "Belfast",
     "foundAt": "2026-12-21T17:47:58.234Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Engineer C# (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
-    "location": "London",
-    "foundAt": "2026-11-21T17:47:58.613Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "End User Support Senior Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
-    "location": "Belfast",
-    "foundAt": "2026-11-21T17:47:58.642Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "Senior Software Engineer (Full Stack)",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Engineer--Full-Stack-_R5298-2",
-    "location": "Belfast",
-    "foundAt": "2026-11-21T17:47:58.670Z"
-  },
-  {
-    "company": "TP ICAP",
-    "title": "QA Engineer",
-    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
-    "location": "Belfast",
-    "foundAt": "2026-11-21T17:47:58.696Z"
   }
 ]
