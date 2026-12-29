@@ -712,5 +712,75 @@
     "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82659",
     "location": "Manchester, Greater Manchester, United Kingdom",
     "foundAt": "2026-12-29T00:00:00.000Z"
+  },
+  {
+    "company": "Checkout.com",
+    "title": "Manager Partner Engineer ",
+    "url": "https://jobs.ashbyhq.com/checkout.com/4be0b1ef-aa7c-4955-9d51-f4617106b0fe",
+    "location": "London",
+    "foundAt": "2026-12-29T15:58:30.844+00:00"
+  },
+  {
+    "company": "Checkout.com",
+    "title": "Manager Partner Engineer ",
+    "url": "https://jobs.ashbyhq.com/checkout.com/f22285f8-702e-4df1-9df7-9a18b2344d51",
+    "location": "London",
+    "foundAt": "2026-12-29T15:59:09.008+00:00"
+  },
+  {
+    "company": "Barclays",
+    "title": "Risk Decisioning Engineering Lead - Barclaycard Payments - BPL",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Risk-Decisioning-Engineering-Lead---Barclaycard-Payments---BPL_JR-0000140487",
+    "location": "2 Locations",
+    "foundAt": "2026-12-23T20:32:46.302Z"
+  },
+  {
+    "company": "TP ICAP",
+    "title": "Senior Engineer",
+    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Senior-Engineer_R6079",
+    "location": "London",
+    "foundAt": "2026-11-29T20:32:51.476Z"
+  },
+  {
+    "company": "TP ICAP",
+    "title": "Team Lead, Software Engineering",
+    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Team-Lead--Software-Engineering_R5993",
+    "location": "London",
+    "foundAt": "2026-11-29T20:32:51.523Z"
+  },
+  {
+    "company": "TP ICAP",
+    "title": "Senior Engineer (Full-Stack)",
+    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Senior-Engineer--Full-Stack-_R5096-1",
+    "location": "London",
+    "foundAt": "2026-11-29T20:32:51.572Z"
+  },
+  {
+    "company": "TP ICAP",
+    "title": "Engineer C# (Full Stack)",
+    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/London/Engineer-C---Full-Stack-_R5595",
+    "location": "London",
+    "foundAt": "2026-11-29T20:32:51.843Z"
+  },
+  {
+    "company": "TP ICAP",
+    "title": "End User Support Senior Engineer",
+    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/End-User-Support-Senior-Engineer_R5955-3",
+    "location": "Belfast",
+    "foundAt": "2026-11-29T20:32:51.879Z"
+  },
+  {
+    "company": "TP ICAP",
+    "title": "Senior Software Engineer (Full Stack)",
+    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-Engineer--Full-Stack-_R5298-2",
+    "location": "Belfast",
+    "foundAt": "2026-11-29T20:32:51.903Z"
+  },
+  {
+    "company": "TP ICAP",
+    "title": "QA Engineer",
+    "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/Belfast/Senior-QA-Engineer_R5498",
+    "location": "Belfast",
+    "foundAt": "2026-11-29T20:32:51.933Z"
   }
 ]
